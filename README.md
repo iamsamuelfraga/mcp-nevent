@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![npm](https://img.shields.io/npm/v/mcp-nevent.svg)](https://www.npmjs.com/package/mcp-nevent)
 [![Help Center](https://img.shields.io/badge/docs-help.nevent.ai-8B5CF6)](https://help.nevent.ai/en/nevent-ai/)
-[![smithery badge](https://smithery.ai/badge/samuel-fraga/nevent-mcp)](https://smithery.ai/servers/samuel-fraga/nevent-mcp)
+[![59 T · 0 R · 0 P on LightNow](https://lightnow.ai/badge/io.github.nevent-dev/mcp-nevent)](https://lightnow.ai/servers/io.github.nevent-dev/mcp-nevent)
 
 Official MCP server for [Nevent](https://nevent.ai/en) — the marketing platform for live event promoters. 125 tools across 28 groups (analytics, segmentation, campaigns and campaign actions, templates, deliverability, paid media, short URLs, media library, events and sales, event actions, contacts and audience, audience changes, WhatsApp templates, push and SMS, newsletters, landing registrations, sending setup, AI and advanced analytics, spreadsheet export, inbox and Instagram comments, chatbot metrics, loyalty, challenges / merch / game / wallet reads, integration status, paid media extras, Magic Link extras, organization settings, multi-tenant, and help/discovery) over **OAuth 2.1** (hosted) or **stdio** (local).
 
